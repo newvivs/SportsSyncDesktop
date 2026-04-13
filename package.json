@@ -1,0 +1,24 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "cd League-Manager-AI && npm install && npm run build",
+    "start": "cd League-Manager-AI && NODE_ENV=production node dist/index.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "drizzle-zod": "^0.8.3",
+    "openai": "^6.22.0",
+    "p-limit": "^7.3.0",
+    "p-retry": "^7.1.1",
+    "react-pdf": "^10.3.0",
+    "sharp": "^0.34.5",
+    "zod": "^4.3.6",
+    "zod-validation-error": "^5.0.0"
+  }
+}
